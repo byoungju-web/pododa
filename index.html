@@ -413,7 +413,7 @@ a{text-decoration:none;color:inherit}
         <span onclick="openLbsTerms()" style="color:var(--pri);cursor:pointer">📜 위치기반서비스 이용약관</span>
         <span onclick="clearMyLocation()" style="color:var(--gray);cursor:pointer">📍 위치 정보 삭제</span>
       </div>
-      <p style="font-size:11.5px;color:#999;text-align:center;margin:0">커버포 · 위치기반서비스사업 신고 제1840호 (방송미디어통신위원회)</p>
+      <p style="font-size:11.5px;color:#999;text-align:center;margin:0">커버포 · 통신판매업 신고 제2026-서울송파-3066호 · 위치기반서비스사업 신고 제1840호 (방송미디어통신위원회)</p>
     </div>
     <!-- 로그인 상태 -->
     <div id="myLoggedIn" style="display:none">
@@ -3106,8 +3106,8 @@ async function wdSubmit() {
 
 // ===== v49 고객센터 · 사업자 정보 · 앱 정보 · 구독 관리 =====
 // 통신판매업 신고번호를 받으면 아래 '' 안에 적기만 하면 사업자 정보 · 이용약관에 함께 나와요 (예: '제2026-서울송파-0000호')
-const PD_MAIL_ORDER_NO = '';
-const PD_APP_VER = 'v60';   // sw.js 의 CACHE_NAME 숫자와 맞춰 올리기
+const PD_MAIL_ORDER_NO = '제2026-서울송파-3066호';
+const PD_APP_VER = 'v62';   // sw.js 의 CACHE_NAME 숫자와 맞춰 올리기
 function pdFillInfo() {
   document.querySelectorAll('.pdMoNo').forEach((el) => { el.textContent = PD_MAIL_ORDER_NO || '신고 처리 중 (번호를 받으면 바로 표시해요)'; });
   document.querySelectorAll('.pdVer').forEach((el) => { el.textContent = PD_APP_VER; });
