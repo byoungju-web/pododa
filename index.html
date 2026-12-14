@@ -1395,7 +1395,9 @@ window.addEventListener('DOMContentLoaded', async () => {
   updateNationUI();
   renderSubCats();
   applyTabRadius();
-  loadPosts();
+  // v63: coverfo 에서 바로 그 탭으로 — pododa.kr/?tab=market · store · delivery · near · nature
+  const pdStart = ({ market: 0, store: 1, delivery: 2, near: 3, nature: 4 })[new URLSearchParams(location.search).get('tab') || ''] || 0;
+  if (pdStart) switchTab(pdStart); else loadPosts();
   // 앱을 열 때 위치를 받지 않는다. 위치는 '내주변' 탭에서 동의한 뒤에만 쓴다.
 });
 
